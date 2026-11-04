@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "slidev slides.md --open",
+    "slides": "slidev slides.md --open",
     "build": "slidev build slides.md",
     "export": "slidev export slides.md"
   },
