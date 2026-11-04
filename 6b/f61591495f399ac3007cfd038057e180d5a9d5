@@ -1,0 +1,40 @@
+README.md
+  h_0a88d9aba8622a 31
+slides.md
+  h_0a88d9aba8622a 20,24,28,32,36,40
+package.json
+  h_0a88d9aba8622a 6
+slides/01-intro.md
+  s_f774a8b7741b87::t_9774294fcc1492 1-400
+slides/02-precepte-1-le-bon-test-ne-ment-pas.md
+  s_f774a8b7741b87::t_4af17740c9ff42 1-349
+slides/03-precepte-2-le-bon-test-on-le-lit.md
+  s_f774a8b7741b87::t_4c98614d1eb498 1-423
+slides/04-precepte-3-le-bon-test-couvre-ce-que-tu-nas-pas-pense-a-tester.md
+  s_f774a8b7741b87::t_70e10c11f494a7 1-366
+slides/05-precepte-4-le-bon-test-protege-larchitecture.md
+  s_f774a8b7741b87::t_488d4e2b2e8338 1-229
+slides/06-conclusion.md
+  s_f774a8b7741b87::t_8b86d1c855910d 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6bf61591495f399ac3007cfd038057e180d5a9d5",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_f774a8b7741b87": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25f40d0-82ac-4328-bca9-6fc8fe1ecb52",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
