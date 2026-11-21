@@ -1,0 +1,22 @@
+slides/06-conclusion.md
+  s_f774a8b7741b87::t_ab450b1deb6968 136-147
+  s_f774a8b7741b87::t_bc97280af89bed 36,38,40-41,43-46,49,52,56,59,63,66,69-70,73,98-106,108-109,111-112,115-116,118,122-128
+  s_f774a8b7741b87::t_147bb197467033 28-35,37,39,47-48,53-55,60-62,67,71-72,74-97,107,110,113-114,117,119-121,129-135
+  s_f774a8b7741b87::t_14fdee292c6476 42,50-51,57-58,64-65,68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dc0bfab183fb19568964b695a9dbdca54b9581ba",
+  "prompts": {},
+  "sessions": {
+    "s_f774a8b7741b87": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25f40d0-82ac-4328-bca9-6fc8fe1ecb52",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
