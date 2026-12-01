@@ -1,0 +1,28 @@
+slides/06-conclusion.md
+  h_0a88d9aba8622a 161-163
+  s_f774a8b7741b87::t_4a726ec72c53f1 149,151-154,159-160,168,177,179
+  s_f774a8b7741b87::t_5f933944bdf46f 150,155-158,164-167,170,173-176,178
+  s_f774a8b7741b87::t_417fc0b1291da5 169,172
+  s_f774a8b7741b87::t_9e5003b0bfce70 171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5724b396c10232bedc7b9969ae28e9b8e39d171d",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_f774a8b7741b87": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25f40d0-82ac-4328-bca9-6fc8fe1ecb52",
+        "model": "unknown"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
