@@ -147,6 +147,37 @@ Source : Addy Osmani, "How the Claude Code team thinks about verification" (X, 1
 -->
 
 ---
+class: atelier-slide
+---
+
+# À vous de chasser !
+
+<div class="flex items-center gap-8 mt-2">
+
+<div class="flex-1 min-w-0">
+
+Tous les préceptes vus aujourd'hui existent sous forme d'**atelier**, sur le code du Bouchonnois :
+
+- **Énoncés** : une histoire par précepte, à faire seul ou en équipe
+- **Guides pas à pas** : chaque étape détaillée, avec les commandes et le code
+- **Branches `solutions`** : `histoires/01` à `05`, pour comparer ou repartir d'un état propre
+
+<div class="accent-badge mt-5">Bonus : une 5e histoire, « Le bon test ne s'écrit pas (toujours) à la main », pas vue aujourd'hui</div>
+
+</div>
+
+<div class="relative w-1/2 flex-shrink-0 pb-10">
+  <img src="/conclusion/atelier-preview.jpg" class="w-full rounded-lg shadow-xl" />
+<br/>
+  <a href="https://github.com/ythirion/le-bon-chasseur-le-mauvais-chasseur-et-le-bon-test" target="_blank" class="link-preview link-preview-sm absolute bottom-0 -right-4 whitespace-nowrap">
+    <div class="link-preview-title">Le bon chasseur, le mauvais chasseur, et le bon test</div>
+    <div class="link-preview-url">github.com/ythirion/le-bon-chasseur-le-mauvais-chasseur-et-le-bon-test</div>
+  </a>
+</div>
+
+</div>
+
+---
 layout: image
 image: /conclusion/aoc.webp
 link: https://coda-dijon.github.io/advent-2026/
