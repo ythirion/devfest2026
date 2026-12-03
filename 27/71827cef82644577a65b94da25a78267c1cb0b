@@ -1,0 +1,20 @@
+slides/02-precepte-1-le-bon-test-ne-ment-pas.md
+  s_f774a8b7741b87::t_50786fb070353d 71
+  s_f774a8b7741b87::t_3a1ad427aed739 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2771827cef82644577a65b94da25a78267c1cb0b",
+  "prompts": {},
+  "sessions": {
+    "s_f774a8b7741b87": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f25f40d0-82ac-4328-bca9-6fc8fe1ecb52",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
