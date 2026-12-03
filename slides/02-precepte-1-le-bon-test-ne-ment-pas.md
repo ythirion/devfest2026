@@ -66,17 +66,9 @@ Ce système sert avant tout à répondre à une **exigence de traçabilité** : 
 codeSlide: true
 ---
 
-# Démo : mutation
+# Démo
 
-<div class="text-lg space-y-3 max-w-2xl">
-
-- On choisit une ligne du code de production
-- On la modifie/supprime à la main - c'est notre `mutant`
-- On relance la suite de tests
-
-<div class="accent-badge mt-4" v-click="1">Si les tests passent toujours : le mutant a survécu...</div>
-
-</div>
+<img src="/01.le-bon-test-ne-ment-pas/mutant.webp" class="h-80 mx-auto mt-4 rounded-lg" />
 
 <!--
 PartieDeChasseService.cs -> TirerSurUneGalinette (l. 91)
